@@ -17,25 +17,27 @@
     "stats",
     "streak"
   ],
-  "hidden": [],
+  "hidden": [
+    "streak"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "Building web apps, AI tools, and interactive learning projects.",
     "typing": true,
     "avatarShape": "gem",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Indonesia"
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "TS · JS · Dart · PHP"
       },
       {
         "icon": "star",
-        "label": "New"
+        "label": "AI & Web Dev"
       }
     ]
   },
@@ -44,15 +46,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Web & AI app developer"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "Building EdTech & interactive tools"
       },
       {
         "icon": "palette",
-        "label": "Into Material Design"
+        "label": "Working with TS, JS, Dart & C#"
       }
     ]
   },
@@ -67,29 +69,37 @@
             "label": "TypeScript"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
+            "icon": "brand:javascript",
+            "label": "JavaScript"
           },
           {
-            "icon": "brand:python",
-            "label": "Python"
+            "icon": "brand:dart",
+            "label": "Dart"
+          },
+          {
+            "icon": "brand:php",
+            "label": "PHP"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "Web & Tools",
         "items": [
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:dotnet",
+            "label": ".NET / C#"
+          },
           {
             "icon": "brand:git",
             "label": "Git"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
           }
         ]
       }
@@ -122,16 +132,12 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/refkyyfm"
       },
       {
         "icon": "brand:discord",
         "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -142,8 +148,8 @@
     "items": [
       {
         "icon": "language",
-        "label": "My website",
-        "url": "https://example.com",
+        "label": "My portfolio",
+        "url": "https://portofolioku.site/",
         "style": "filled"
       },
       {
