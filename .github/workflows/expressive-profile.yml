@@ -21,9 +21,10 @@ jobs:
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
-      - name: Remove credit badge
+      - name: Remove credit badge and bust image cache
         run: |
           sed -i '/Made with Expressive Profile/d' README.md
+          sed -i 's/\.svg/.svg?v=${{ github.run_number }}/g' README.md
           rm -f assets/credit-light.svg assets/credit-dark.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
