@@ -1,0 +1,491 @@
+{
+ "key": "4f402c2c",
+ "stars": 0,
+ "contributions": 677,
+ "repos": 31,
+ "followers": 8,
+ "languages": [
+  [
+   "JavaScript",
+   28499949
+  ],
+  [
+   "Blade",
+   5197960
+  ],
+  [
+   "CSS",
+   3800765
+  ],
+  [
+   "HTML",
+   3441333
+  ],
+  [
+   "TypeScript",
+   3206495
+  ],
+  [
+   "PHP",
+   2195672
+  ],
+  [
+   "Dart",
+   1403580
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 23,
+    "today": true
+   },
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 11
+ },
+ "pins": [
+  {
+   "name": "AplikasiNoteAi",
+   "url": "https://github.com/refkyaja/AplikasiNoteAi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "DIscere",
+   "url": "https://github.com/refkyaja/DIscere",
+   "text": "Papan tulis interaktif berbasis kanvas dengan bantuan AI — kuis otomatis, kelompok/kerja sama, template kelas, dan game edukatif. Dibangun untuk Logicodix 2026, subtema Smart & Fun Education.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "canvas",
+    "education",
+    "hackathon",
+    "interactive-whiteboard",
+    "whiteboard"
+   ]
+  },
+  {
+   "name": "EduVerse_PaAri",
+   "url": "https://github.com/refkyaja/EduVerse_PaAri",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "LektureAi",
+   "url": "https://github.com/refkyaja/LektureAi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "Portofolio-refky",
+   "url": "https://github.com/refkyaja/Portofolio-refky",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Website-UMKN",
+   "url": "https://github.com/Kalzz76/Website-UMKN",
+   "text": "Membuat Web untuk membantu/mempermudah UMKN",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "refkyaja",
+   "url": "https://github.com/refkyaja/refkyaja",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Artyon",
+   "url": "https://github.com/refkyaja/Artyon",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "DIscere",
+   "url": "https://github.com/refkyaja/DIscere",
+   "text": "Papan tulis interaktif berbasis kanvas dengan bantuan AI — kuis otomatis, kelompok/kerja sama, template kelas, dan game edukatif. Dibangun untuk Logicodix 2026, subtema Smart & Fun Education.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "canvas",
+    "education",
+    "hackathon",
+    "interactive-whiteboard",
+    "whiteboard"
+   ]
+  },
+  {
+   "name": "game-tariktambang-mtk",
+   "url": "https://github.com/refkyaja/game-tariktambang-mtk",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "Portofolio-refky",
+   "url": "https://github.com/refkyaja/Portofolio-refky",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "EduVerseId",
+   "url": "https://github.com/refkyaja/EduVerseId",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "SistemPengelolaanMasjid",
+   "url": "https://github.com/refkyaja/SistemPengelolaanMasjid",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "EduVerse_PaAri",
+   "url": "https://github.com/refkyaja/EduVerse_PaAri",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Bisnis-Center",
+   "url": "https://github.com/refkyaja/Bisnis-Center",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "RTRWMultimedia",
+   "url": "https://github.com/refkyaja/RTRWMultimedia",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "laravel-paari",
+   "url": "https://github.com/refkyaja/laravel-paari",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "RT-RW-Multimedia",
+   "url": "https://github.com/refkyaja/RT-RW-Multimedia",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LektureAi",
+   "url": "https://github.com/refkyaja/LektureAi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "EduVerse",
+   "url": "https://github.com/refkyaja/EduVerse",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "CBT-PAI",
+   "url": "https://github.com/refkyaja/CBT-PAI",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "lektura-ai",
+   "url": "https://github.com/refkyaja/lektura-ai",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Latihan_rumah_sakit",
+   "url": "https://github.com/refkyaja/Latihan_rumah_sakit",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ClassQu",
+   "url": "https://github.com/refkyaja/ClassQu",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "AplikasiNoteAi",
+   "url": "https://github.com/refkyaja/AplikasiNoteAi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "Classio-Kalzz",
+   "url": "https://github.com/refkyaja/Classio-Kalzz",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "MyMbg",
+   "url": "https://github.com/refkyaja/MyMbg",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "Portofolioku",
+   "url": "https://github.com/refkyaja/Portofolioku",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Web-Personal-Branding",
+   "url": "https://github.com/refkyaja/Web-Personal-Branding",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "WepPaAri",
+   "url": "https://github.com/refkyaja/WepPaAri",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "perpus",
+   "url": "https://github.com/refkyaja/perpus",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "Aplikasi-MBG",
+   "url": "https://github.com/refkyaja/Aplikasi-MBG",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "Sekolah",
+   "url": "https://github.com/refkyaja/Sekolah",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "App_KriyaRajut",
+   "url": "https://github.com/refkyaja/App_KriyaRajut",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "SSMS",
+   "url": "https://github.com/refkyaja/SSMS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "SMS",
+   "url": "https://github.com/refkyaja/SMS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MBG",
+   "url": "https://github.com/refkyaja/MBG",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  }
+ ]
+}
