@@ -23,21 +23,21 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "Building web apps, AI tools, and interactive learning projects.",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
     "avatarShape": "gem",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Indonesia"
+        "label": "Earth"
       },
       {
         "icon": "code",
-        "label": "TS · JS · Dart · PHP"
+        "label": "TypeScript · Laravel"
       },
       {
-        "icon": "star",
-        "label": "AI & Web Dev"
+        "icon": "sports_esports",
+        "label": "Valorant"
       }
     ]
   },
@@ -46,15 +46,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Web & AI app developer"
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
-        "label": "Building EdTech & interactive tools"
+        "label": "Mostly frontend"
       },
       {
         "icon": "palette",
-        "label": "Working with TS, JS, Dart & C#"
+        "label": "Into Material Design"
       }
     ]
   },
@@ -69,46 +69,80 @@
             "label": "TypeScript"
           },
           {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
-            "icon": "brand:dart",
-            "label": "Dart"
+            "icon": "brand:python",
+            "label": "Python"
           },
           {
-            "icon": "brand:php",
-            "label": "PHP"
+            "icon": "brand:laravel",
+            "label": "Laravel"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySql"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
           }
         ]
       },
       {
-        "title": "Web & Tools",
+        "title": "Tools",
         "items": [
-          {
-            "icon": "brand:html5",
-            "label": "HTML5"
-          },
-          {
-            "icon": "brand:css",
-            "label": "CSS"
-          },
-          {
-            "icon": "brand:dotnet",
-            "label": ".NET / C#"
-          },
           {
             "icon": "brand:git",
             "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:unity",
+            "label": "Unity"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercell"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
-    "overrides": {},
+    "source": "manual",
+    "repos": [
+      "Portofolio-refky",
+      "DIscere",
+      "EduVerse_PaAri",
+      "LektureAi"
+    ],
+    "overrides": {
+      "LektureAi": {
+        "icon": "brand:flutter"
+      },
+      "DIscere": {
+        "icon": "school"
+      },
+      "Portofolio-refky": {
+        "icon": "person"
+      },
+      "EduVerse_PaAri": {
+        "icon": "brand:typescript"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -132,23 +166,24 @@
   "socials": {
     "items": [
       {
-        "icon": "brand:instagram",
-        "url": "https://instagram.com/refkyyfm"
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/889121954571886663"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/refkyyfm/"
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
-    "card": true
+    "fill": "brand",
+    "card": true,
+    "shape": "soft"
   },
   "buttons": {
     "items": [
       {
         "icon": "language",
-        "label": "My portfolio",
+        "label": "My website",
         "url": "https://portofolioku.site/",
         "style": "filled"
       },
@@ -158,6 +193,7 @@
         "url": "",
         "style": "tonal"
       }
-    ]
+    ],
+    "card": true
   }
 }
