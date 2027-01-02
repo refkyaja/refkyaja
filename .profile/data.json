@@ -1,5 +1,5 @@
 {
- "key": "a723ff64",
+ "key": "cf147b64",
  "stars": 0,
  "contributions": 691,
  "repos": 31,
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 11
  },
  "pins": [
